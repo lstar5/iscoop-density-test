@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/iscoop-density-test/static/css/main.59b571a1.css",
+    "main.js": "/iscoop-density-test/static/js/main.2fc14a6d.js",
+    "static/css/478.4afeed3f.chunk.css": "/iscoop-density-test/static/css/478.4afeed3f.chunk.css",
+    "static/js/478.d7a9c7a0.chunk.js": "/iscoop-density-test/static/js/478.d7a9c7a0.chunk.js",
+    "static/js/833.e7334855.chunk.js": "/iscoop-density-test/static/js/833.e7334855.chunk.js",
+    "static/js/489.fdf45bdf.chunk.js": "/iscoop-density-test/static/js/489.fdf45bdf.chunk.js",
+    "static/js/206.302a23aa.chunk.js": "/iscoop-density-test/static/js/206.302a23aa.chunk.js",
+    "index.html": "/iscoop-density-test/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.59b571a1.css",
+    "static/js/main.2fc14a6d.js"
+  ]
+}
